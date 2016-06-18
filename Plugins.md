@@ -11,7 +11,7 @@ public interface IFileNotifier
 ```
 to create our own plugin add FileNotifier.dll as reference to your project. Your class has to implemented IFileNotifier interface. Moreover you have to add reference to System.ComponentModel.Composition and add Export attribute `[Export(typeof(IFileNotifier))]`.
 
-### TextFileNotifierPlugin
+### TextFileNotifierPlugin project presents how plugin should looks like.
 ```
 [Export(typeof(IFileNotifier))]
 public class TextFileNotifierPlugin : IFileNotifier
