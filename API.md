@@ -28,4 +28,5 @@ public void AddFileToObserverPath(string json)
 }
 ```
 ### JavaScript
+To create javascript client application I used _Microsoft.AspNet.SignalR.JS_ NugetPackage. 
 
