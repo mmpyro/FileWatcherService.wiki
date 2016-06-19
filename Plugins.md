@@ -2,7 +2,7 @@
 If it is your first approach with MEF (Managed Extensibility Framework) go to: https://msdn.microsoft.com/en-us/library/dd460648(v=vs.100).aspx 
 
 ### IFileNotifier interface
-```
+```cs
 public interface IFileNotifier
 {
     void OnCreated(FileSystemEventArgs arg);
@@ -12,7 +12,7 @@ public interface IFileNotifier
 to create our own plugin add FileNotifier.dll as reference to your project. Your class has to implemented IFileNotifier interface. Moreover you have to add reference to System.ComponentModel.Composition and add Export attribute `[Export(typeof(IFileNotifier))]`.
 
 ### TextFileNotifierPlugin project presents how plugin should looks like.
-```
+```cs
 [Export(typeof(IFileNotifier))]
 public class TextFileNotifierPlugin : IFileNotifier
 {
