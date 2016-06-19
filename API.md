@@ -39,7 +39,7 @@ $.connection.hub.start();
 
 ###Add file to observed files
 ```javascript
-var obj = { directoryPath: 'D:\test'), filter: '*.*', withSubDirectories: true };
+var obj = { directoryPath: 'D:\test', filter: '*.*', withSubDirectories: true };
 notifier.server.addFileToObserverPath(JSON.stringify(obj));
 ```
 
@@ -53,4 +53,9 @@ Create callback on client site
 notifier.client.getObservedPaths = function(data) {
    ...
 }
+```
+
+###Remove file from observed paths
+```javascript
+notifier.server.removeObservedPath('D:\test');
 ```
