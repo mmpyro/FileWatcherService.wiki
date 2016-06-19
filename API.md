@@ -1,4 +1,4 @@
-## C#\
+## C*#*
 Method sends to caller list of all curentlly observed files.
 ```cs
 public void GetObservedPaths()
