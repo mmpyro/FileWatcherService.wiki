@@ -37,5 +37,20 @@ notifier = $.connection.fileNotifierHub;
 $.connection.hub.start();
 ```
 
+###Add file to observed files
+```javascript
+var obj = { directoryPath: 'D:\test'), filter: '*.*', withSubDirectories: true };
+notifier.server.addFileToObserverPath(JSON.stringify(obj));
+```
 
+###Get list of observer paths
+```javascript
+notifier.server.getObservedPaths();
+```
 
+Create callback on client site
+```javascript
+notifier.client.getObservedPaths = function(data) {
+   ...
+}
+```
