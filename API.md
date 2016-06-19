@@ -59,3 +59,22 @@ notifier.client.getObservedPaths = function(data) {
 ```javascript
 notifier.server.removeObservedPath('D:\test');
 ```
+
+###Monitoring actuall client connection state
+```javascript
+$.connection.hub.stateChanged(function (change) {
+ if (change.newState === $.signalR.connectionState.reconnecting) {
+      ...
+ }
+ else if (change.newState === $.signalR.connectionState.connected) {
+      ...
+ }
+});
+```
+
+###Update when notification will come
+```javascript
+notifier.client.notify = function (message) {
+   ...
+};
+```
